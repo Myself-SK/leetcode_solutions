@@ -1,5 +1,7 @@
 # Traffic Signal Color
 
+**LeetCode Problem:** [#3894 - Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
+
 ## Problem
 
 Given a timer value, return the corresponding traffic signal color:

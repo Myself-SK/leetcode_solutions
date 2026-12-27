@@ -1,6 +1,8 @@
  
 # Two Sum
 
+**LeetCode Problem:** [#1 - Two Sum](https://leetcode.com/problems/two-sum/)
+
 ## Problem
 
 Given an array of integers `nums` and an integer `target`, return the indices of the two numbers whose sum equals `target`.

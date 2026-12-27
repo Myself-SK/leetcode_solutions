@@ -1,5 +1,7 @@
 # Find Minimum in Rotated Sorted Array
 
+**LeetCode Problem:** [#153 - Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+
 ## Problem
 
 Given a rotated sorted array of unique integers, return the minimum value in the array.
